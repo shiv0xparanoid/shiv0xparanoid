@@ -1,49 +1,14 @@
 {
  "user": "shiv0xparanoid",
- "total": 186,
- "current_streak": 68,
- "longest_streak": 68,
+ "total": 188,
+ "current_streak": 69,
+ "longest_streak": 69,
  "best_day": {
   "date": "2026-02-05",
   "count": 14,
   "level": 4
  },
  "days": [
-  {
-   "date": "2025-12-07",
-   "count": 0,
-   "level": 0
-  },
-  {
-   "date": "2025-12-08",
-   "count": 0,
-   "level": 0
-  },
-  {
-   "date": "2025-12-09",
-   "count": 0,
-   "level": 0
-  },
-  {
-   "date": "2025-12-10",
-   "count": 0,
-   "level": 0
-  },
-  {
-   "date": "2025-12-11",
-   "count": 0,
-   "level": 0
-  },
-  {
-   "date": "2025-12-12",
-   "count": 0,
-   "level": 0
-  },
-  {
-   "date": "2025-12-13",
-   "count": 0,
-   "level": 0
-  },
   {
    "date": "2025-12-14",
    "count": 0,
@@ -1861,6 +1826,11 @@
   },
   {
    "date": "2026-12-12",
+   "count": 2,
+   "level": 1
+  },
+  {
+   "date": "2026-12-13",
    "count": 1,
    "level": 1
   }
