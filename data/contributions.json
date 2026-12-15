@@ -1,8 +1,8 @@
 {
  "user": "shiv0xparanoid",
- "total": 188,
- "current_streak": 69,
- "longest_streak": 69,
+ "total": 190,
+ "current_streak": 70,
+ "longest_streak": 70,
  "best_day": {
   "date": "2026-02-05",
   "count": 14,
@@ -1831,8 +1831,18 @@
   },
   {
    "date": "2026-12-13",
+   "count": 2,
+   "level": 1
+  },
+  {
+   "date": "2026-12-14",
    "count": 1,
    "level": 1
+  },
+  {
+   "date": "2026-12-15",
+   "count": 0,
+   "level": 0
   }
  ]
 }
